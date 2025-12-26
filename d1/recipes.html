@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Diet Plans</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>🥗 Balanced Diet</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="diet-plans.html">Diet Plans</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h1 class="fade">Choose Your Diet Plan</h1>
+
+  <div class="cards">
+
+    <div class="plan-card reveal" onclick="showPlan('loss')">
+      <img src="weight loss.jpeg">
+      <h3>Weight Loss</h3>
+    </div>
+
+    <div class="plan-card reveal" onclick="showPlan('gain')">
+      <img src="https://ayuvya.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fayuvya_images%2Fblog_image%2Fweight_gain_14-5-24.webp&w=1080&q=75">
+      <h3>Weight Gain</h3>
+    </div>
+
+    <div class="plan-card reveal" onclick="showPlan('student')">
+     <img src="https://www.livofy.com/health/wp-content/uploads/2024/06/1-5.png">
+      <h3>Student Diet</h3>
+    </div>
+
+    <div class="plan-card reveal" onclick="showPlan('kids')">
+      <img src="https://www.womendailymagazine.com/wp-content/uploads/2018/06/the-importance-of-proper-nutrition-for-your-child-1.jpg">
+      <h3>Kids Diet</h3>
+    </div>
+
+  </div>
+
+  <div id="plan-details" class="details"></div>
+</section>
+
+<footer>Stay Healthy 💚</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

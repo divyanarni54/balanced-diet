@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>Balanced Diet</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="diet-plans.html">Diet Plans</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="bmi.html">BMI</a>
+    </nav>
+</header>
+
+<div class="form-container reveal">
+    <h2>BMI Calculator</h2>
+
+    <input type="number" id="weight" placeholder="Weight (kg)">
+    <input type="number" id="height" placeholder="Height (cm)">
+    <button class="btn" onclick="calculateBMI()">Calculate</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script src="js/bmi.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weight Loss Diet Plan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>🥗 Balanced Diet</h2>
+  <a href="diet-plans.html">⬅ Back to Diet Plans</a>
+</header>
+
+<section class="hero">
+  <h1>Weight Loss Diet Plan</h1>
+</section>
+
+<section class="section">
+  <div class="cards">
+    <div class="card">
+      <h3>🎯 Goal</h3>Reduce body fat while maintaining nutrition
+    </div>
+    <div class="card">
+      <h3>🍎 Foods to Eat</h3>Fruits, vegetables, lean protein, water
+    </div>
+    <div class="card">
+      <h3>🚫 Avoid</h3>Sugary drinks, fried food, junk food
+    </div>
+  </div>
+
+  <button onclick="showMeal()">View Daily Meal Plan</button>
+
+  <div id="mealPlan">
+    <h2>Daily Meal Plan</h2>
+    <p><b>Breakfast:</b> Oats + fruits + green tea</p>
+    <p><b>Snack:</b> Apple or cucumber</p>
+    <p><b>Lunch:</b> Brown rice + vegetables + dal</p>
+    <p><b>Evening:</b> Nuts / sprouts</p>
+    <p><b>Dinner:</b> Soup + salad</p>
+  </div>
+</section>
+
+<footer>Eat Smart • Stay Fit 💚</footer>
+
+<script>
+function showMeal(){
+  document.getElementById("mealPlan").style.display="block";
+  document.getElementById("mealPlan").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
